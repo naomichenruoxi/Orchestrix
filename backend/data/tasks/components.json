@@ -1,0 +1,81 @@
+[
+    {
+      "id": "C-BATT-EARBUD",
+      "name": "Earbud Battery Pack",
+      "team": "Battery",
+      "dependencies": ["C-PMIC", "C-PCBA-EARBUD"]
+    },
+    {
+      "id": "C-BATT-CASE",
+      "name": "Charging Case Battery",
+      "team": "Battery",
+      "dependencies": ["C-PMIC", "C-PCBA-CASE"]
+    },
+    {
+      "id": "C-RF-FRONTEND",
+      "name": "RF Front-End Module",
+      "team": "RF",
+      "dependencies": ["C-ANTENNA-EARBUD", "C-PCBA-EARBUD"]
+    },
+    {
+      "id": "C-ANTENNA-EARBUD",
+      "name": "Earbud Antenna",
+      "team": "RF",
+      "dependencies": ["C-MECH-EARBUD-HOUSING"]
+    },
+    {
+      "id": "C-MECH-EARBUD-HOUSING",
+      "name": "Earbud Mechanical Housing",
+      "team": "Mechanical",
+      "dependencies": []
+    },
+    {
+      "id": "C-MECH-CASE-HINGE",
+      "name": "Charging Case Hinge Assembly",
+      "team": "Mechanical",
+      "dependencies": ["C-MECH-CASE-SHELL"]
+    },
+    {
+      "id": "C-MECH-CASE-SHELL",
+      "name": "Charging Case Shell",
+      "team": "Mechanical",
+      "dependencies": []
+    },
+    {
+      "id": "C-PCBA-EARBUD",
+      "name": "Earbud Main PCBA",
+      "team": "EE",
+      "dependencies": ["C-RF-FRONTEND", "C-AUDIO-AMP", "C-MCU"]
+    },
+    {
+      "id": "C-PCBA-CASE",
+      "name": "Charging Case PCBA",
+      "team": "EE",
+      "dependencies": ["C-PMIC", "C-USB-C-PORT"]
+    },
+    {
+      "id": "C-AUDIO-AMP",
+      "name": "Audio Amplifier + Codec",
+      "team": "EE",
+      "dependencies": []
+    },
+    {
+      "id": "C-MCU",
+      "name": "Main Microcontroller / SoC",
+      "team": "Firmware",
+      "dependencies": []
+    },
+    {
+      "id": "C-PMIC",
+      "name": "Power Management IC",
+      "team": "EE",
+      "dependencies": []
+    },
+    {
+      "id": "C-USB-C-PORT",
+      "name": "USB-C Connector",
+      "team": "Mechanical",
+      "dependencies": ["C-MECH-CASE-SHELL"]
+    }
+  ]
+  

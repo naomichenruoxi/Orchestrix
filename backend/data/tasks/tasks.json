@@ -1,0 +1,209 @@
+[
+    {
+      "id": "T-101",
+      "title": "Finalize earbud battery cell specification",
+      "team": "Battery",
+      "status": "In Progress",
+      "due_date": "2025-03-05",
+      "depends_on": [],
+      "blocks": ["T-140", "T-210"]
+    },
+    {
+      "id": "T-102",
+      "title": "Qualify second-source battery supplier",
+      "team": "Battery",
+      "status": "Not Started",
+      "due_date": "2025-03-15",
+      "depends_on": ["T-101"],
+      "blocks": ["T-211"]
+    },
+    {
+      "id": "T-110",
+      "title": "Implement battery soak test protocol",
+      "team": "Battery",
+      "status": "In Progress",
+      "due_date": "2025-03-08",
+      "depends_on": [],
+      "blocks": []
+    },
+    {
+      "id": "T-120",
+      "title": "Analyze battery self-discharge data",
+      "team": "Battery",
+      "status": "Not Started",
+      "due_date": "2025-03-12",
+      "depends_on": ["T-110"],
+      "blocks": []
+    },
+  
+    {
+      "id": "T-140",
+      "title": "Release EVT main board layout",
+      "team": "EE",
+      "status": "Blocked",
+      "due_date": "2025-03-10",
+      "depends_on": ["T-101"],
+      "blocks": ["T-150"]
+    },
+    {
+      "id": "T-150",
+      "title": "Assemble first 20 EVT PCBA units",
+      "team": "EE",
+      "status": "Not Started",
+      "due_date": "2025-03-18",
+      "depends_on": ["T-140"],
+      "blocks": ["T-301"]
+    },
+    {
+      "id": "T-160",
+      "title": "Run EVT electrical bring-up tests",
+      "team": "EE",
+      "status": "Not Started",
+      "due_date": "2025-03-19",
+      "depends_on": ["T-150"],
+      "blocks": []
+    },
+  
+    {
+      "id": "T-201",
+      "title": "Prototype RF antenna variants",
+      "team": "RF",
+      "status": "In Progress",
+      "due_date": "2025-03-06",
+      "depends_on": [],
+      "blocks": ["T-202"]
+    },
+    {
+      "id": "T-202",
+      "title": "Select EVT antenna design",
+      "team": "RF",
+      "status": "Not Started",
+      "due_date": "2025-03-11",
+      "depends_on": ["T-201"],
+      "blocks": ["T-203"]
+    },
+    {
+      "id": "T-203",
+      "title": "RF range & detuning characterization (ear phantom)",
+      "team": "RF",
+      "status": "Not Started",
+      "due_date": "2025-03-17",
+      "depends_on": ["T-150", "T-202"],
+      "blocks": []
+    },
+  
+    {
+      "id": "T-210",
+      "title": "Define case battery capacity and targets",
+      "team": "Battery",
+      "status": "Done",
+      "due_date": "2025-02-20",
+      "depends_on": [],
+      "blocks": []
+    },
+    {
+      "id": "T-211",
+      "title": "Update risk log with battery yield concerns",
+      "team": "Battery",
+      "status": "In Progress",
+      "due_date": "2025-03-04",
+      "depends_on": ["T-102"],
+      "blocks": []
+    },
+  
+    {
+      "id": "T-301",
+      "title": "Assemble EVT mechanical housings (earbuds)",
+      "team": "Mechanical",
+      "status": "In Progress",
+      "due_date": "2025-03-12",
+      "depends_on": ["T-150"],
+      "blocks": ["T-302"]
+    },
+    {
+      "id": "T-302",
+      "title": "Assemble charging case EVT housings with hinge",
+      "team": "Mechanical",
+      "status": "Blocked",
+      "due_date": "2025-03-13",
+      "depends_on": ["T-301"],
+      "blocks": ["T-303"]
+    },
+    {
+      "id": "T-303",
+      "title": "Run hinge cycle fatigue test (10k cycles)",
+      "team": "Mechanical",
+      "status": "Not Started",
+      "due_date": "2025-03-18",
+      "depends_on": ["T-302"],
+      "blocks": []
+    },
+  
+    {
+      "id": "T-350",
+      "title": "Evaluate alternate hinge materials",
+      "team": "Mechanical",
+      "status": "Not Started",
+      "due_date": "2025-03-20",
+      "depends_on": [],
+      "blocks": []
+    },
+  
+    {
+      "id": "T-401",
+      "title": "Bring-up EVT firmware build (basic audio + BT)",
+      "team": "Firmware",
+      "status": "In Progress",
+      "due_date": "2025-03-14",
+      "depends_on": ["T-150"],
+      "blocks": ["T-402"]
+    },
+    {
+      "id": "T-402",
+      "title": "Add RF + battery diagnostics logging",
+      "team": "Firmware",
+      "status": "Not Started",
+      "due_date": "2025-03-19",
+      "depends_on": ["T-401"],
+      "blocks": []
+    },
+  
+    {
+      "id": "T-501",
+      "title": "Define EVT acoustic test plan",
+      "team": "Audio",
+      "status": "Done",
+      "due_date": "2025-02-28",
+      "depends_on": [],
+      "blocks": ["T-502"]
+    },
+    {
+      "id": "T-502",
+      "title": "Execute EVT acoustic tests on 10 units",
+      "team": "Audio",
+      "status": "Not Started",
+      "due_date": "2025-03-20",
+      "depends_on": ["T-150", "T-501"],
+      "blocks": []
+    },
+  
+    {
+      "id": "T-601",
+      "title": "Define factory test coverage for EVT",
+      "team": "Manufacturing Test",
+      "status": "In Progress",
+      "due_date": "2025-03-09",
+      "depends_on": [],
+      "blocks": ["T-602"]
+    },
+    {
+      "id": "T-602",
+      "title": "Implement initial PCBA functional test script",
+      "team": "Manufacturing Test",
+      "status": "Not Started",
+      "due_date": "2025-03-16",
+      "depends_on": ["T-601"],
+      "blocks": []
+    }
+  ]
+  
