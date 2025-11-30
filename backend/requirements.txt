@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+apscheduler
+pydantic
+langchain
+langchain-community
+
+# GEMINI
+google-generativeai
+langchain-google-genai
+
+# storage
+chromadb
+faiss-cpu
+
+python-dotenv

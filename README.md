@@ -1,5 +1,6 @@
 # Orchestrix
 An MCP that reads all the docs/tasks for a hardware project, keeps a mental model of components &amp; milestones, and can answer questions / surface risks like a project / product manager.
+<<<<<<< HEAD
 
 # 🧩 MCP‑Style Architecture
 Although Orchestrix runs as a standard FastAPI microservice, its internal design follows the MCP (Model Context Protocol) pattern used by advanced agentic systems.
@@ -120,3 +121,5 @@ While not using MCP wire format, your FastAPI backend gives the same capabilitie
 /v1/run-daily → background job trigger
 
 This makes Orchestrix deployable as a service that other MCP frameworks could call.
+=======
+>>>>>>> origin/roxy-clean
